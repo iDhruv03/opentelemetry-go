@@ -22,7 +22,8 @@ type ResourceMetrics struct {
 	ScopeMetrics []ScopeMetrics
 }
 
-// ScopeMetrics is a collection of Metrics Produces by a Meter.
+// ScopeMetrics is a collection of [Metrics] grouped under an
+// [instrumentation.Scope].
 type ScopeMetrics struct {
 	// Scope is the Scope that the Meter was created with.
 	Scope instrumentation.Scope
